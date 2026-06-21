@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<title>おしゃれボタン</title>
+
+<style>
+body {
+  background-color: #f5f7fa;
+  text-align: center;
+  padding-top: 100px;
+  font-family: sans-serif;
+}
+
+/* ボタン風リンク */
+.btn {
+  display: inline-block;
+  padding: 15px 30px;
+  font-size: 18px;
+  color: white;
+  background: linear-gradient(135deg, #4facfe, #00f2fe);
+  text-decoration: none;
+  border-radius: 50px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+  transition: all 0.3s ease;
+}
+
+/* ホバー時 */
+.btn:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+}
+
+/* クリック時 */
+.btn:active {
+  transform: translateY(0);
+  box-shadow: 0 5px 10px rgba(0,0,0,0.2);
+}
+</style>
+
+</head>
+<body>
+
+<a href="https://www.example.com" class="btn">
+  サイトへ移動
+</a>
+
+</body>
+</html>
